@@ -1,0 +1,91 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37827.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "assets", "assets", "{378C6980-3F46-4A2D-90A8-9F2D9B2014AB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "sounds", "sounds", "{7A29863A-1AA2-4F92-997E-348EC6614CF6}"
+	ProjectSection(SolutionItems) = preProject
+		C:\Users\polin\Downloads\danny-evo-a-night-of-snow.mp3 = C:\Users\polin\Downloads\danny-evo-a-night-of-snow.mp3
+		C:\Users\polin\Downloads\ikson-christmas.mp3 = C:\Users\polin\Downloads\ikson-christmas.mp3
+		C:\Users\polin\Downloads\jingle-punks-deck-the-halls-instrumental.mp3 = C:\Users\polin\Downloads\jingle-punks-deck-the-halls-instrumental.mp3
+		C:\Users\polin\Downloads\kevin-macleod-deck-the-halls-b.mp3 = C:\Users\polin\Downloads\kevin-macleod-deck-the-halls-b.mp3
+		C:\Users\polin\Downloads\twin-musicom-canon-and-variation.mp3 = C:\Users\polin\Downloads\twin-musicom-canon-and-variation.mp3
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewYearColoring.Domain", "NewYearColoring.Domain\NewYearColoring.Domain.csproj", "{741A42B9-6604-44BB-A09D-67A4F5A415C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewYearColoring.Data", "NewYearColoring.Data\NewYearColoring.Data.csproj", "{5529CFE7-1F0C-4D3D-9BCF-1393F25C30D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewYearColoring.Application", "NewYearColoring.Application\NewYearColoring.Application.csproj", "{DC073CF1-E4B0-48C8-B277-1C567EA81294}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewYearColoring.Infrastructure", "NewYearColoring.Infrastructure\NewYearColoring.Infrastructure.csproj", "{77D5AE38-452D-42E2-9439-D9F3EB5025DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewYearColoring.WPF", "NewYearColoring.WPF\NewYearColoring.WPF.csproj", "{C8948A45-6FB2-4943-BB8A-D0CF14756558}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "coloring", "coloring", "{4FA4132F-206F-4A5C-B504-0250C6F469DE}"
+	ProjectSection(SolutionItems) = preProject
+		C:\Users\polin\Downloads\raskraska-anime-kotenok.png = C:\Users\polin\Downloads\raskraska-anime-kotenok.png
+		C:\Users\polin\Downloads\raskraska-domik-antistress.png = C:\Users\polin\Downloads\raskraska-domik-antistress.png
+		C:\Users\polin\Downloads\raskraska-domik-s-venkom.png = C:\Users\polin\Downloads\raskraska-domik-s-venkom.png
+		C:\Users\polin\Downloads\raskraska-novyy-god-list-06.png = C:\Users\polin\Downloads\raskraska-novyy-god-list-06.png
+		C:\Users\polin\Downloads\raskraska-pryanik-antistress.png = C:\Users\polin\Downloads\raskraska-pryanik-antistress.png
+		C:\Users\polin\Downloads\raskraska-pryanik-bantik.png = C:\Users\polin\Downloads\raskraska-pryanik-bantik.png
+		C:\Users\polin\Downloads\raskraska-sneg-21.png = C:\Users\polin\Downloads\raskraska-sneg-21.png
+		C:\Users\polin\Downloads\raskraska-sneg-23.png = C:\Users\polin\Downloads\raskraska-sneg-23.png
+		C:\Users\polin\Downloads\raskraska-sneg-24.png = C:\Users\polin\Downloads\raskraska-sneg-24.png
+		C:\Users\polin\Downloads\raskraska-sneg-26.png = C:\Users\polin\Downloads\raskraska-sneg-26.png
+		C:\Users\polin\Downloads\raskraska-sneg-27.png = C:\Users\polin\Downloads\raskraska-sneg-27.png
+		C:\Users\polin\Downloads\raskraska-sneg-39.png = C:\Users\polin\Downloads\raskraska-sneg-39.png
+		C:\Users\polin\Downloads\raskraska-sneg-49.png = C:\Users\polin\Downloads\raskraska-sneg-49.png
+		C:\Users\polin\Downloads\raskraska-sova-antistress.png = C:\Users\polin\Downloads\raskraska-sova-antistress.png
+		C:\Users\polin\Downloads\raskraska-sova-i-zvezda.png = C:\Users\polin\Downloads\raskraska-sova-i-zvezda.png
+		C:\Users\polin\Downloads\Пикачу на Рождество.jpg = C:\Users\polin\Downloads\Пикачу на Рождество.jpg
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{741A42B9-6604-44BB-A09D-67A4F5A415C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{741A42B9-6604-44BB-A09D-67A4F5A415C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{741A42B9-6604-44BB-A09D-67A4F5A415C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{741A42B9-6604-44BB-A09D-67A4F5A415C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5529CFE7-1F0C-4D3D-9BCF-1393F25C30D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5529CFE7-1F0C-4D3D-9BCF-1393F25C30D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5529CFE7-1F0C-4D3D-9BCF-1393F25C30D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5529CFE7-1F0C-4D3D-9BCF-1393F25C30D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC073CF1-E4B0-48C8-B277-1C567EA81294}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC073CF1-E4B0-48C8-B277-1C567EA81294}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC073CF1-E4B0-48C8-B277-1C567EA81294}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC073CF1-E4B0-48C8-B277-1C567EA81294}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77D5AE38-452D-42E2-9439-D9F3EB5025DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77D5AE38-452D-42E2-9439-D9F3EB5025DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77D5AE38-452D-42E2-9439-D9F3EB5025DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77D5AE38-452D-42E2-9439-D9F3EB5025DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8948A45-6FB2-4943-BB8A-D0CF14756558}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8948A45-6FB2-4943-BB8A-D0CF14756558}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8948A45-6FB2-4943-BB8A-D0CF14756558}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8948A45-6FB2-4943-BB8A-D0CF14756558}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7A29863A-1AA2-4F92-997E-348EC6614CF6} = {378C6980-3F46-4A2D-90A8-9F2D9B2014AB}
+		{741A42B9-6604-44BB-A09D-67A4F5A415C7} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{5529CFE7-1F0C-4D3D-9BCF-1393F25C30D7} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{DC073CF1-E4B0-48C8-B277-1C567EA81294} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{77D5AE38-452D-42E2-9439-D9F3EB5025DF} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{C8948A45-6FB2-4943-BB8A-D0CF14756558} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{4FA4132F-206F-4A5C-B504-0250C6F469DE} = {378C6980-3F46-4A2D-90A8-9F2D9B2014AB}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD607311-DB62-41BF-AC07-E1F4321D71C7}
+	EndGlobalSection
+EndGlobal
