@@ -1,0 +1,26 @@
+﻿<Window x:Class="NewYearColoring.WPF.Views.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Настройки" Width="500" Height="450"
+        WindowStartupLocation="CenterOwner">
+	<StackPanel Margin="15">
+		<TextBlock Text="Настройки" FontSize="20" Margin="0,0,0,15"/>
+
+		<CheckBox Content="Звуки вкл." IsChecked="{Binding SoundEnabled}" Margin="0,5"/>
+		<CheckBox Content="Музыка вкл." IsChecked="{Binding MusicEnabled}" Margin="0,5"/>
+
+		<TextBlock Text="Громкость музыки:" Margin="0,10,0,0"/>
+		<Slider Minimum="0" Maximum="100" Value="{Binding MusicVolume}" Margin="0,5"/>
+
+		<CheckBox Content="Тёмная тема" IsChecked="{Binding DarkTheme}" Margin="0,10,0,5"/>
+
+		<TextBlock Text="Размер кисти по умолчанию:" Margin="0,10,0,0"/>
+		<Slider Minimum="1" Maximum="20" Value="{Binding DefaultBrushSize}" Margin="0,5"/>
+
+		<CheckBox Content="Показывать подсказки" IsChecked="{Binding HintsEnabled}" Margin="0,10,0,5"/>
+
+		<Button Content="Сбросить к исходным" Margin="0,20,0,0"
+                Command="{Binding ResetCommand}"/>
+		<Button Content="Закрыть" Margin="0,10,0,0" Click="Close_Click"/>
+	</StackPanel>
+</Window>

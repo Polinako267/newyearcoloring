@@ -6,7 +6,11 @@ using System.Threading.Tasks;
 
 namespace NewYearColoring.Domain.Enums
 {
-    internal class MoodType
+    public enum MoodType
     {
+        Funny,      
+        Calm,       
+        Fairy,      
+        Frosty      
     }
 }

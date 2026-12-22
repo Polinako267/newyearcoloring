@@ -6,7 +6,9 @@ using System.Threading.Tasks;
 
 namespace NewYearColoring.Domain.Enums
 {
-    internal class SortType
+    public enum SortType
     {
+        ByTitle,
+        ByDate
     }
 }

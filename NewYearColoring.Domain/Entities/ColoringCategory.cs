@@ -6,7 +6,9 @@ using System.Threading.Tasks;
 
 namespace NewYearColoring.Domain.Entities
 {
-    internal class ColoringCategory
+    public class ColoringCategory
     {
+        public int Id { get; set; }
+        public string Name { get; set; } = string.Empty;
     }
 }

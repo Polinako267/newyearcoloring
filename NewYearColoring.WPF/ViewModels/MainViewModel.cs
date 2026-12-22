@@ -1,6 +1,7 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using NewYearColoring.WPF.Services;
+using NewYearColoring.WPF.ViewModels.Colorings;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -21,11 +22,14 @@ namespace NewYearColoring.WPF.ViewModels
 
         public event Action? ProfileRequested;                              
         public event Action? LoginRequested;                                
-        public event Action? SettingsRequested;                             
-
-        public MainViewModel(AppState state)
+        public event Action? SettingsRequested;
+        public GalleryViewModel Gallery { get; }
+        public EditorViewModel Editor { get; }
+        public MainViewModel(AppState state, GalleryViewModel gallery, EditorViewModel editor)
         {
             _state = state;
+            Gallery = gallery;
+            Editor = editor;
             Mode = state.Mode;
             UpdateStatusHint();
             UpdateDaysToNewYear();

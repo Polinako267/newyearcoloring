@@ -26,26 +26,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewYearColoring.Infrastruct
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewYearColoring.WPF", "NewYearColoring.WPF\NewYearColoring.WPF.csproj", "{C8948A45-6FB2-4943-BB8A-D0CF14756558}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "coloring", "coloring", "{4FA4132F-206F-4A5C-B504-0250C6F469DE}"
-	ProjectSection(SolutionItems) = preProject
-		C:\Users\polin\Downloads\raskraska-anime-kotenok.png = C:\Users\polin\Downloads\raskraska-anime-kotenok.png
-		C:\Users\polin\Downloads\raskraska-domik-antistress.png = C:\Users\polin\Downloads\raskraska-domik-antistress.png
-		C:\Users\polin\Downloads\raskraska-domik-s-venkom.png = C:\Users\polin\Downloads\raskraska-domik-s-venkom.png
-		C:\Users\polin\Downloads\raskraska-novyy-god-list-06.png = C:\Users\polin\Downloads\raskraska-novyy-god-list-06.png
-		C:\Users\polin\Downloads\raskraska-pryanik-antistress.png = C:\Users\polin\Downloads\raskraska-pryanik-antistress.png
-		C:\Users\polin\Downloads\raskraska-pryanik-bantik.png = C:\Users\polin\Downloads\raskraska-pryanik-bantik.png
-		C:\Users\polin\Downloads\raskraska-sneg-21.png = C:\Users\polin\Downloads\raskraska-sneg-21.png
-		C:\Users\polin\Downloads\raskraska-sneg-23.png = C:\Users\polin\Downloads\raskraska-sneg-23.png
-		C:\Users\polin\Downloads\raskraska-sneg-24.png = C:\Users\polin\Downloads\raskraska-sneg-24.png
-		C:\Users\polin\Downloads\raskraska-sneg-26.png = C:\Users\polin\Downloads\raskraska-sneg-26.png
-		C:\Users\polin\Downloads\raskraska-sneg-27.png = C:\Users\polin\Downloads\raskraska-sneg-27.png
-		C:\Users\polin\Downloads\raskraska-sneg-39.png = C:\Users\polin\Downloads\raskraska-sneg-39.png
-		C:\Users\polin\Downloads\raskraska-sneg-49.png = C:\Users\polin\Downloads\raskraska-sneg-49.png
-		C:\Users\polin\Downloads\raskraska-sova-antistress.png = C:\Users\polin\Downloads\raskraska-sova-antistress.png
-		C:\Users\polin\Downloads\raskraska-sova-i-zvezda.png = C:\Users\polin\Downloads\raskraska-sova-i-zvezda.png
-		C:\Users\polin\Downloads\Пикачу на Рождество.jpg = C:\Users\polin\Downloads\Пикачу на Рождество.jpg
-	EndProjectSection
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -83,7 +63,6 @@ Global
 		{DC073CF1-E4B0-48C8-B277-1C567EA81294} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
 		{77D5AE38-452D-42E2-9439-D9F3EB5025DF} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
 		{C8948A45-6FB2-4943-BB8A-D0CF14756558} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
-		{4FA4132F-206F-4A5C-B504-0250C6F469DE} = {378C6980-3F46-4A2D-90A8-9F2D9B2014AB}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {DD607311-DB62-41BF-AC07-E1F4321D71C7}

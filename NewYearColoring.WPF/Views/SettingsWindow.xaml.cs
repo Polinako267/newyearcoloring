@@ -10,19 +10,19 @@ using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace NewYearColoring.WPF.Views.Coloring
+namespace NewYearColoring.WPF.Views
 {
     /// <summary>
-    /// Логика взаимодействия для GalleryView.xaml
+    /// Логика взаимодействия для SettingsWindow.xaml
     /// </summary>
-    public partial class GalleryView : UserControl
+    public partial class SettingsWindow : Window
     {
-        public GalleryView()
+        public SettingsWindow()
         {
             InitializeComponent();
         }
+        private void Close_Click(object sender, RoutedEventArgs e) => Close();
     }
 }

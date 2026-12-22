@@ -1,4 +1,5 @@
-﻿using NewYearColoring.WPF.ViewModels.Auth;
+﻿using NewYearColoring.Application.Auth;
+using NewYearColoring.WPF.ViewModels.Auth;
 using System;
 using System.Collections.Generic;
 using System.Linq;

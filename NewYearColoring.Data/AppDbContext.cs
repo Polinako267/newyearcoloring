@@ -8,15 +8,22 @@ using System.Threading.Tasks;
 
 namespace NewYearColoring.Data
 {
-    public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options)
+    public class AppDbContext : DbContext
     {
         public DbSet<User> Users => Set<User>();
         public DbSet<UserSettings> UserSettings => Set<UserSettings>();
+        public DbSet<Coloring> Colorings => Set<Coloring>();
+        public DbSet<ColoringCategory> ColoringCategories => Set<ColoringCategory>();
+        public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.Entity<User>().HasIndex(u => u.Login).IsUnique();
             modelBuilder.Entity<UserSettings>().HasKey(s => s.UserId);
+            modelBuilder.Entity<Coloring>()
+            .HasOne(c => c.Category)
+            .WithMany()
+            .HasForeignKey(c => c.CategoryId);
             base.OnModelCreating(modelBuilder);
         }
     }

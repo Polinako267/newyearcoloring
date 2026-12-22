@@ -30,4 +30,9 @@
 	  <Resource Include="Resources\Icons\palettecolor.ico" />
 	</ItemGroup>
 
+	<ItemGroup>
+		<Content Include="assets\colorings\**\*.*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
 </Project>

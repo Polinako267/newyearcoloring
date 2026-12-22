@@ -12,7 +12,6 @@ namespace NewYearColoring.Application.Auth
     public class AuthenticationService(IUserRepository users)
     {
         private readonly IUserRepository _users = users;
-
         private static bool IsValidLogin(string login) =>
             login.Length is >= 3 and <= 20 &&
             login.All(c => (c < 128 && char.IsLetterOrDigit(c)) || c == '_');

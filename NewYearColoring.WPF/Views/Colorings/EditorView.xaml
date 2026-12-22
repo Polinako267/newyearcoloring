@@ -1,0 +1,71 @@
+﻿<UserControl x:Class="NewYearColoring.WPF.Views.Colorings.EditorView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:conv="clr-namespace:NewYearColoring.WPF.Converters">
+	<DockPanel>
+		<Border DockPanel.Dock="Top" Padding="10" Background="#FFEFEFEF">
+			<StackPanel Orientation="Horizontal">
+				<Button Content="Заливка" Command="{Binding SetFillToolCommand}" ToolTip="Залить область (FR-4.1)"/>
+				<Button Content="Кисть" Command="{Binding SetBrushToolCommand}" Margin="5,0,0,0" ToolTip="Рисовать (FR-4.8)"/>
+				<Button Content="Ластик" Command="{Binding SetEraserToolCommand}" Margin="5,0,0,0" ToolTip="Ластик (FR-4.4)"/>
+				<Button Content="Пипетка" Command="{Binding SetPipetteToolCommand}" Margin="5,0,0,0" ToolTip="Пипетка (FR-4.10)"/>
+				<Button Content="Очистить" Command="{Binding ClearCommand}" Margin="10,0,0,0" ToolTip="Очистить (FR-4.5)"/>
+				<Button Content="Отменить" Command="{Binding UndoCommand}" Margin="5,0,0,0" ToolTip="Отменить (Ctrl+Z)"/>
+				<Button Content="Вернуть" Command="{Binding RedoCommand}" Margin="5,0,0,0" ToolTip="Вернуть (Ctrl+Y)"/>
+				<Button Content="Залить фон" Command="{Binding FillBackgroundCommand}" Margin="5,0,0,0"/>
+				<Button Content="Рамка" Command="{Binding ToggleFrameCommand}" Margin="5,0,0,0"/>
+				<Button Content="Подсказать цвет" Margin="5,0,0,0"/>
+				<Button Content="К галерее" Command="{Binding BackToGalleryCommand}" Margin="5,0,0,0"/>
+			</StackPanel>
+		</Border>
+		<Border DockPanel.Dock="Right" Width="220" Padding="10" Background="#FFF7F7F7">
+			<StackPanel>
+				<TextBlock Text="{Binding CurrentColorName, StringFormat='Сейчас: {0}'}" FontWeight="Bold"/>
+				<ItemsControl ItemsSource="{Binding AllColors}" Margin="0,10,0,0">
+					<ItemsControl.ItemsPanel>
+						<ItemsPanelTemplate>
+							<WrapPanel/>
+						</ItemsPanelTemplate>
+					</ItemsControl.ItemsPanel>
+					<ItemsControl.ItemTemplate>
+						<DataTemplate>
+							<Button Width="32" Height="32" Margin="2"
+                                    ToolTip="{Binding Name}"
+                                    Background="{Binding Hex}"
+                                    Command="{Binding DataContext.SelectColorCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                    CommandParameter="{Binding}"/>
+						</DataTemplate>
+					</ItemsControl.ItemTemplate>
+				</ItemsControl>
+
+				<Button Content="Случайный цвет" Command="{Binding RandomColorCommand}" Margin="0,10,0,0"/>
+
+				<TextBlock Text="Последние:" Margin="0,15,0,5"/>
+				<ItemsControl ItemsSource="{Binding RecentColors}">
+					<ItemsControl.ItemsPanel>
+						<ItemsPanelTemplate>
+							<WrapPanel/>
+						</ItemsPanelTemplate>
+					</ItemsControl.ItemsPanel>
+					<ItemsControl.ItemTemplate>
+						<DataTemplate>
+							<Border Width="20" Height="20" Margin="1" Background="{Binding Hex}"/>
+						</DataTemplate>
+					</ItemsControl.ItemTemplate>
+				</ItemsControl>
+			</StackPanel>
+		</Border>
+		<Border DockPanel.Dock="Bottom" Padding="10" Background="#FFEFEFEF">
+			<DockPanel>
+				<TextBlock DockPanel.Dock="Right" Text="{Binding FilledRegions, StringFormat='Закрашено областей: {0}'}"/>
+				<TextBlock Text="{Binding CurrentTool, StringFormat='Инструмент: {0}'}"/>
+				<TextBlock Text="{Binding CurrentColorName, StringFormat='Цвет: {0}'}" Margin="20,0,0,0"/>
+				<TextBlock Text="Несохранённые изменения" Foreground="Red" Margin="20,0,0,0"
+                           Visibility="{Binding HasUnsavedChanges, Converter={StaticResource BoolToVisibility}}"/>
+			</DockPanel>
+		</Border>
+		<Grid Background="White" MouseLeftButtonDown="CanvasImage_MouseLeftButtonDown">
+			<Image x:Name="CanvasImage" Source="{Binding CurrentBitmap, Converter={StaticResource SkToImage}}" Stretch="Uniform"/>
+		</Grid>
+	</DockPanel>
+</UserControl>
