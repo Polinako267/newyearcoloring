@@ -7,11 +7,13 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Media;
 
 namespace NewYearColoring.WPF.ViewModels
 {
     public partial class MainViewModel : ObservableObject
     {
+        public DrawingViewModel Drawing { get; }
         private readonly AppState _state;
         public AppState State => _state;
 
@@ -25,11 +27,12 @@ namespace NewYearColoring.WPF.ViewModels
         public event Action? SettingsRequested;
         public GalleryViewModel Gallery { get; }
         public EditorViewModel Editor { get; }
-        public MainViewModel(AppState state, GalleryViewModel gallery, EditorViewModel editor)
+        public MainViewModel(AppState state, GalleryViewModel gallery, EditorViewModel editor, DrawingViewModel drawing)
         {
             _state = state;
             Gallery = gallery;
             Editor = editor;
+            Drawing = drawing;
             Mode = state.Mode;
             UpdateStatusHint();
             UpdateDaysToNewYear();

@@ -1,10 +1,7 @@
 ﻿using SkiaSharp;
 using System;
-using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Data;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
@@ -21,7 +18,7 @@ namespace NewYearColoring.WPF.Converters
             using var converted = new SKBitmap(info);
             using (var canvas = new SKCanvas(converted))
             {
-                canvas.DrawBitmap(bmp, 0, 0, new SKSamplingOptions(SKFilterMode.Nearest, SKMipmapMode.None));
+                canvas.DrawBitmap(bmp, 0, 0);
                 canvas.Flush();
             }
 

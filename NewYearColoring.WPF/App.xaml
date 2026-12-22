@@ -3,10 +3,11 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 			 xmlns:conv="clr-namespace:NewYearColoring.WPF.Converters">
 	<Application.Resources>
-		<conv:BoolToVisibilityConverter x:Key="BoolToVisibility"/>
-		<conv:InverseBoolToVisibilityConverter x:Key="InverseBoolToVisibility"/>
-		<conv:EqualsConverter x:Key="EqualsColoringConverter"/>
-		<conv:EqualsConverter x:Key="EqualsDrawingConverter"/>
-		<conv:SKBitmapToImageSourceConverter x:Key="SkToImage"/>
-	</Application.Resources>
+        <conv:BoolToVisibilityConverter x:Key="BoolToVisibility"/>
+        <conv:InverseBoolToVisibilityConverter x:Key="InverseBoolToVisibility"/>
+        <conv:EqualsConverter x:Key="EqualsColoringConverter"/>
+        <conv:EqualsConverter x:Key="EqualsDrawingConverter"/>
+        <conv:SKBitmapToImageSourceConverter x:Key="SkToImage"/>
+		<conv:BytesToImageConverter x:Key="BytesToImage"/>
+    </Application.Resources>
 </Application>

@@ -14,12 +14,16 @@ namespace NewYearColoring.Data
         public DbSet<UserSettings> UserSettings => Set<UserSettings>();
         public DbSet<Coloring> Colorings => Set<Coloring>();
         public DbSet<ColoringCategory> ColoringCategories => Set<ColoringCategory>();
+        public DbSet<UserWork> UserWorks => Set<UserWork>();
+        public DbSet<Achievement> Achievements => Set<Achievement>();
+        public DbSet<UserAchievement> UserAchievements => Set<UserAchievement>();
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.Entity<User>().HasIndex(u => u.Login).IsUnique();
             modelBuilder.Entity<UserSettings>().HasKey(s => s.UserId);
+            modelBuilder.Entity<UserAchievement>().HasKey(ua => new { ua.UserId, ua.AchievementId });
             modelBuilder.Entity<Coloring>()
             .HasOne(c => c.Category)
             .WithMany()

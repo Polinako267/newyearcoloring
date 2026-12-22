@@ -3,8 +3,10 @@ using Microsoft.Extensions.DependencyInjection;
 using NewYearColoring.Application.Auth;
 using NewYearColoring.Application.Colorings;
 using NewYearColoring.Application.Palette;
+using NewYearColoring.Application.Works;
 using NewYearColoring.Data;
 using NewYearColoring.Data.Repositories;
+using NewYearColoring.Domain.Entities;
 using NewYearColoring.Domain.Interfaces;
 using NewYearColoring.WPF.Services;
 using NewYearColoring.WPF.ViewModels;
@@ -42,6 +44,11 @@ namespace NewYearColoring.WPF
             services.AddSingleton<ColoringEditorService>();
             services.AddSingleton<EditorViewModel>();
             services.AddSingleton<SettingsViewModel>();
+            services.AddSingleton<DrawingEditorService>();
+            services.AddSingleton<DrawingViewModel>();
+            services.AddSingleton<IWorkRepository, WorkRepository>();
+            services.AddSingleton<IAchievementRepository, AchievementRepository>();
+            services.AddSingleton<WorkService>();
             _services = services.BuildServiceProvider();
 
             using (var scope = _services.CreateScope())
@@ -89,6 +96,16 @@ namespace NewYearColoring.WPF
                             index++;
                         }
                     }
+                    db.SaveChanges();
+                }
+                if (!db.Achievements.Any())
+                {
+                    db.Achievements.AddRange(
+                        new Achievement { Code = "FIRST_COLORING", Title = "Первая раскраска", Description = "Вы закрасили первую раскраску" },
+                        new Achievement { Code = "TEN_COLORINGS", Title = "10 раскрасок", Description = "10 раскрасок закрашено" },
+                        new Achievement { Code = "FIRST_DRAWING", Title = "Первый рисунок", Description = "Создан первый рисунок" },
+                        new Achievement { Code = "TEN_DRAWINGS", Title = "10 рисунков", Description = "Создано 10 рисунков" }
+                    );
                     db.SaveChanges();
                 }
             }

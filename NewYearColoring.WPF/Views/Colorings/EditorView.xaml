@@ -16,6 +16,9 @@
 				<Button Content="Рамка" Command="{Binding ToggleFrameCommand}" Margin="5,0,0,0"/>
 				<Button Content="Подсказать цвет" Margin="5,0,0,0"/>
 				<Button Content="К галерее" Command="{Binding BackToGalleryCommand}" Margin="5,0,0,0"/>
+				<Button Content="Сохранить" Command="{Binding SaveCommand}" Margin="10,0,0,0" ToolTip="Сохранить на компьютер (Ctrl+S)"/>
+				<Button Content="Печать" Command="{Binding PrintCommand}" Margin="5,0,0,0" ToolTip="Печать (Ctrl+P)"/>
+				<Button Content="В мои работы" Command="{Binding SaveToAccountCommand}" Margin="5,0,0,0"/>
 			</StackPanel>
 		</Border>
 		<Border DockPanel.Dock="Right" Width="220" Padding="10" Background="#FFF7F7F7">

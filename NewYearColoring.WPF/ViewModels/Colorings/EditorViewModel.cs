@@ -16,7 +16,12 @@ namespace NewYearColoring.WPF.ViewModels.Colorings
     {
         private readonly ColoringEditorService _editor;
         private readonly PaletteService _palette;
-
+        public event Action? SaveRequested;
+        public event Action? PrintRequested;
+        public event Action? SaveToAccountRequested;
+        [RelayCommand] private void Save() => SaveRequested?.Invoke();       
+        [RelayCommand] private void Print() => PrintRequested?.Invoke();     
+        [RelayCommand] private void SaveToAccount() => SaveToAccountRequested?.Invoke();                         
         public EditorViewModel(ColoringEditorService editor, PaletteService palette)
         {
             _editor = editor;
