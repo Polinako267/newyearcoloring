@@ -5,17 +5,6 @@ VisualStudioVersion = 17.14.37827.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "assets", "assets", "{378C6980-3F46-4A2D-90A8-9F2D9B2014AB}"
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "sounds", "sounds", "{7A29863A-1AA2-4F92-997E-348EC6614CF6}"
-	ProjectSection(SolutionItems) = preProject
-		C:\Users\polin\Downloads\danny-evo-a-night-of-snow.mp3 = C:\Users\polin\Downloads\danny-evo-a-night-of-snow.mp3
-		C:\Users\polin\Downloads\ikson-christmas.mp3 = C:\Users\polin\Downloads\ikson-christmas.mp3
-		C:\Users\polin\Downloads\jingle-punks-deck-the-halls-instrumental.mp3 = C:\Users\polin\Downloads\jingle-punks-deck-the-halls-instrumental.mp3
-		C:\Users\polin\Downloads\kevin-macleod-deck-the-halls-b.mp3 = C:\Users\polin\Downloads\kevin-macleod-deck-the-halls-b.mp3
-		C:\Users\polin\Downloads\twin-musicom-canon-and-variation.mp3 = C:\Users\polin\Downloads\twin-musicom-canon-and-variation.mp3
-	EndProjectSection
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewYearColoring.Domain", "NewYearColoring.Domain\NewYearColoring.Domain.csproj", "{741A42B9-6604-44BB-A09D-67A4F5A415C7}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewYearColoring.Data", "NewYearColoring.Data\NewYearColoring.Data.csproj", "{5529CFE7-1F0C-4D3D-9BCF-1393F25C30D7}"
@@ -57,7 +46,6 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{7A29863A-1AA2-4F92-997E-348EC6614CF6} = {378C6980-3F46-4A2D-90A8-9F2D9B2014AB}
 		{741A42B9-6604-44BB-A09D-67A4F5A415C7} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
 		{5529CFE7-1F0C-4D3D-9BCF-1393F25C30D7} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
 		{DC073CF1-E4B0-48C8-B277-1C567EA81294} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}

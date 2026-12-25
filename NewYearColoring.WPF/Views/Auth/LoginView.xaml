@@ -9,7 +9,7 @@
             <TextBox Text="{Binding Login, UpdateSourceTrigger=PropertyChanged}" Margin="0,3,0,10"/>
 
             <TextBlock Text="Пароль"/>
-            <PasswordBox x:Name="PasswordBox" PasswordChanged="PasswordBox_Changed" Margin="0,3,0,10"/>
+			<PasswordBox x:Name="PasswordBox" PasswordChanged="PasswordBox_Changed"/>
 
             <TextBlock Text="{Binding ErrorMessage}" Foreground="Red" Margin="0,0,0,10"/>
 

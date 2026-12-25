@@ -3,60 +3,63 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:conv="clr-namespace:NewYearColoring.WPF.Converters"
         xmlns:views="clr-namespace:NewYearColoring.WPF.Views.Colorings"
-        Title="Новогодняя раскраска" Height="600" Width="900"
-        Icon="Resources/Icons/palettecolor.ico">
+        Title="Новогодняя раскраска" Width="1100" Height="700"
+        Icon="Resources/Icons/palettecolor.ico"
+        Background="{DynamicResource WindowBackgroundBrush}">
 
-    <Window.Resources>
-        <conv:BoolToVisibilityConverter x:Key="BoolToVisibility"/>
-        <conv:InverseBoolToVisibilityConverter x:Key="InverseBoolToVisibility"/>
-        <conv:EqualsConverter x:Key="EqualsColoringConverter"/>
-        <conv:EqualsConverter x:Key="EqualsDrawingConverter"/>
-    </Window.Resources>
+	<Window.Resources>
+		<conv:BoolToVisibilityConverter x:Key="BoolToVisibility"/>
+		<conv:InverseBoolToVisibilityConverter x:Key="InverseBoolToVisibility"/>
+		<conv:EqualsConverter x:Key="EqualsColoringConverter"/>
+		<conv:EqualsConverter x:Key="EqualsDrawingConverter"/>
+		<conv:EqualsConverter x:Key="EqualsConverter"/>
+	</Window.Resources>
 
-    <Window.InputBindings>
-        <KeyBinding Modifiers="Ctrl" Key="D1" Command="{Binding SetColoringModeCommand}"/>
-        <KeyBinding Modifiers="Ctrl" Key="D2" Command="{Binding SetDrawingModeCommand}"/>
-    </Window.InputBindings>
+	<Window.InputBindings>
+		<KeyBinding Modifiers="Ctrl" Key="D1" Command="{Binding SetColoringModeCommand}"/>
+		<KeyBinding Modifiers="Ctrl" Key="D2" Command="{Binding SetDrawingModeCommand}"/>
+		<KeyBinding Modifiers="Ctrl" Key="Z" Command="{Binding Editor.UndoCommand}"/>
+		<KeyBinding Modifiers="Ctrl" Key="Y" Command="{Binding Editor.RedoCommand}"/>
+		<KeyBinding Modifiers="Ctrl" Key="S" Command="{Binding Editor.SaveCommand}"/>
+		<KeyBinding Modifiers="Ctrl" Key="P" Command="{Binding Editor.PrintCommand}"/>
+		<KeyBinding Key="E" Command="{Binding Editor.SetEraserToolCommand}"/>
+		<KeyBinding Key="B" Command="{Binding Editor.SetBrushToolCommand}"/>
+		<KeyBinding Key="Escape" Command="{Binding CloseCommand}"/>
+	</Window.InputBindings>
 
-    <DockPanel>
-        <Border DockPanel.Dock="Top" Padding="10" Background="#FFEFEFEF">
-            <DockPanel LastChildFill="False">
-                <Button DockPanel.Dock="Right"
-                        Content="Настройки"
-                        Command="{Binding OpenSettingsCommand}"
-                        Margin="5,0,0,0"/>
-                <Button DockPanel.Dock="Right"
-                        Content="Профиль"
-                        Command="{Binding OpenProfileCommand}"
-                        Visibility="{Binding State.IsGuest, Converter={StaticResource InverseBoolToVisibility}}"/>
-                <Button DockPanel.Dock="Right"
-                        Content="Войти / Регистрация"
-                        Command="{Binding OpenLoginCommand}"
-                        Visibility="{Binding State.IsGuest, Converter={StaticResource BoolToVisibility}}"/>
-            </DockPanel>
-        </Border>
+	<DockPanel Background="{DynamicResource WinterBackgroundBrush}">
+		<Border x:Name="TopBar" DockPanel.Dock="Top" Padding="10" Background="{DynamicResource PanelBackgroundBrush}">
+			<DockPanel LastChildFill="False">
+				<Button DockPanel.Dock="Right" Content="Настройки" Command="{Binding OpenSettingsCommand}" Width="130"/>
+				<Button DockPanel.Dock="Right" Content="Профиль" Command="{Binding OpenProfileCommand}" Width="130"
+						Visibility="{Binding State.IsGuest, Converter={StaticResource InverseBoolToVisibility}}"/>
+				<Button DockPanel.Dock="Right" Content="Войти / Регистрация" Command="{Binding OpenLoginCommand}" Width="130"
+						Visibility="{Binding State.IsGuest, Converter={StaticResource BoolToVisibility}}"/>
+			</DockPanel>
+		</Border>
 
-        <Border DockPanel.Dock="Top" Padding="10">
-            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-                <RadioButton Content="Раскрасить" GroupName="Mode"
-                             IsChecked="{Binding Mode, Converter={StaticResource EqualsColoringConverter}, ConverterParameter=Coloring}"
-                             Command="{Binding SetColoringModeCommand}"
-                             Margin="0,0,20,0"/>
-                <RadioButton Content="Рисовать" GroupName="Mode"
-                             IsChecked="{Binding Mode, Converter={StaticResource EqualsDrawingConverter}, ConverterParameter=Drawing}"
-                             Command="{Binding SetDrawingModeCommand}"/>
-            </StackPanel>
-        </Border>
+		<Border x:Name="ModeBar" DockPanel.Dock="Top" Padding="10">
+			<StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+				<RadioButton Content="Раскрасить" GroupName="Mode"
+							 Style="{StaticResource ModeRadioStyle}"
+							 IsChecked="{Binding Mode, Converter={StaticResource EqualsColoringConverter}, ConverterParameter=Coloring}"
+							 Command="{Binding SetColoringModeCommand}" Margin="0,0,20,0"/>
+				<RadioButton Content="Рисовать" GroupName="Mode"
+							 Style="{StaticResource ModeRadioStyle}"
+							 IsChecked="{Binding Mode, Converter={StaticResource EqualsDrawingConverter}, ConverterParameter=Drawing}"
+							 Command="{Binding SetDrawingModeCommand}"/>
+			</StackPanel>
+		</Border>
 
-        <Border DockPanel.Dock="Bottom" Padding="10" Background="#FFEFEFEF">
-            <DockPanel>
-                <TextBlock DockPanel.Dock="Right" Text="{Binding DaysToNewYear}"/>
-                <TextBlock Text="{Binding StatusHint}"/>
-            </DockPanel>
-        </Border>
+		<Border DockPanel.Dock="Bottom" Padding="10" Background="{DynamicResource PanelBackgroundBrush}">
+			<DockPanel>
+				<TextBlock DockPanel.Dock="Right" Text="{Binding DaysToNewYear}"/>
+				
+			</DockPanel>
+		</Border>
 
-        <Grid x:Name="ContentHost" Background="White" Opacity="{Binding ContentOpacity}">
-            <views:GalleryView DataContext="{Binding Gallery}"/>
-        </Grid>
-    </DockPanel>
+		<Grid x:Name="ContentHost" Background="{DynamicResource WindowBackgroundBrush}" Opacity="{Binding ContentOpacity}">
+			<views:GalleryView DataContext="{Binding Gallery}"/>
+		</Grid>
+	</DockPanel>
 </Window>

@@ -5,7 +5,7 @@ namespace NewYearColoring.Infrastructure.FileSystem;
 
 public class ImageSaver
 {
-    public static void SavePng(SKBitmap bitmap, string filePath)
+    public void SavePng(SKBitmap bitmap, string filePath)
     {
         using var image = SKImage.FromBitmap(bitmap);
         using var data = image.Encode(SKEncodedImageFormat.Png, 100);
@@ -13,7 +13,7 @@ public class ImageSaver
         data.SaveTo(stream);
     }
 
-    public static void SaveJpg(SKBitmap bitmap, string filePath, int quality = 90)
+    public void SaveJpg(SKBitmap bitmap, string filePath, int quality = 90)
     {
         using var image = SKImage.FromBitmap(bitmap);
         using var data = image.Encode(SKEncodedImageFormat.Jpeg, quality);

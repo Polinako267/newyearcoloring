@@ -18,6 +18,8 @@ namespace NewYearColoring.Data
         public DbSet<Achievement> Achievements => Set<Achievement>();
         public DbSet<UserAchievement> UserAchievements => Set<UserAchievement>();
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
+        public DbSet<HistoryEntry> HistoryEntries => Set<HistoryEntry>();
+        public DbSet<UserStatistics> UserStatistics => Set<UserStatistics>();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -29,6 +31,7 @@ namespace NewYearColoring.Data
             .WithMany()
             .HasForeignKey(c => c.CategoryId);
             base.OnModelCreating(modelBuilder);
+            modelBuilder.Entity<UserStatistics>().HasKey(s => s.UserId);
         }
     }
 }
